@@ -1,9 +1,34 @@
 cv:
   label: Assistant Professor of Organizational Behavior
   email: amankabra4@gmail.com
+  location: USA
+  image: ""
   summary: Organizational behavior scholar studying judgment and decision making.
 
+  social_networks:
+    - network: Email
+      username: amankabra4@gmail.com
+    - network: LinkedIn
+      username: amankabra
+
   sections:
+    Education:
+      - institution: Pennsylvania State University
+        location: USA
+        area: "Management & Organization (Track: Organizational Behavior)"
+        studyType: Ph.D.
+        start_date: 2021
+        end_date: 2026
+        highlights:
+          - "Dissertation: Beyond Workload: How Demand Configurations Shape Strain"
+
+      - institution: BITS Pilani
+        location: India
+        area: Manufacturing Engineering
+        studyType: B.E. (Hons.)
+        start_date: 2013
+        end_date: 2017
+
     Experience:
       - company: Spears School of Business, Oklahoma State University
         position: Assistant Professor (tenure track)
@@ -28,23 +53,6 @@ cv:
         location: India
         start_date: 2017
         end_date: 2018
-
-    Education:
-      - institution: Pennsylvania State University
-        location: USA
-        area: "Management & Organization (Track: Organizational Behavior)"
-        studyType: Ph.D.
-        start_date: 2021
-        end_date: 2026
-        highlights:
-          - "Dissertation: Beyond Workload: How Demand Configurations Shape Strain"
-
-      - institution: BITS Pilani
-        location: India
-        area: Manufacturing Engineering
-        studyType: B.E. (Hons.)
-        start_date: 2013
-        end_date: 2017
 
     Conference Presentations:
       - bullet: "Schouten, M. E., **Kabra, A.**, & Humphrey, S. E. (2026). Expertise evaluation: A dimensional framework. 21st Annual INGRoup Conference, Pittsburgh, PA."

@@ -2,8 +2,10 @@
 layout: page
 permalink: /teaching/
 title: Teaching
+description:
 nav: true
 nav_order: 3
+calendar: false
 ---
 
 My teaching runs on a loop: **practice teaches the principle, and the principle sharpens the practice**.

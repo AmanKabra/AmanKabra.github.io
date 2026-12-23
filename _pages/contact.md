@@ -2,6 +2,7 @@
 layout: page
 permalink: /contact/
 title: Work With Me
+description:
 nav: true
 nav_order: 6
 ---
