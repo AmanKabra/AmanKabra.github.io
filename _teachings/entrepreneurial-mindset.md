@@ -15,5 +15,5 @@ MGMT 215 is a 3-credit undergraduate course at the Smeal College of Business. St
 
 ## Semesters Taught
 
-- **Fall 2024** — Student rating: 5/5
-- **Spring 2024** — Student rating: 5/5
+- **Fall 2024** — Student evaluations: median 5/5, mean 5/5
+- **Spring 2024** — Student evaluations: median 5/5, mean 4.50/5

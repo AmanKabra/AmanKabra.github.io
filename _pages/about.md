@@ -8,7 +8,7 @@ subtitle: >
 
 profile:
   align: right
-  image: prof_pic.png
+  image: aman-kabra.jpg
   image_circular: false
   more_info: >
 
@@ -24,10 +24,8 @@ latest_posts:
   enabled: false
 ---
 
-I study **how people make decisions** — as an individual, as a team, and as a multiteam system.
+I am an Assistant Professor of Organizational Behavior at the Spears School of Business, Oklahoma State University. My research examines **how people make decisions** — as individuals, as teams, and as multiteam systems.
 
-I am an Assistant Professor of Organizational Behavior at Oklahoma State. I completed my Ph.D. at Penn State, advised by Stephen E. Humphrey.
+My work spans expertise evaluation, team design, and organizational structure, and appears in *Organizational Behavior and Human Decision Processes* and *Academy of Management Annals*. I draw on experiments, field studies, computational modeling, natural language processing, and network analysis.
 
-I chase this question with whatever quant methods the problem demands — experiments, field studies, computational models, natural language processing, and network analysis.
-
-I came to organizational behavior from operations — health care operations research at the Indian School of Business, an edtech startup, and global ad campaigns at InMobi.
+Before entering academia, I worked in health care operations research at the Indian School of Business, founded a consultancy, and managed global advertising campaigns at InMobi. I hold a Ph.D. in Management and Organization from Penn State.

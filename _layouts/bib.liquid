@@ -142,7 +142,7 @@
 
     <!-- Year and Title (APA: (Year). Title.) -->
     <div class="title">
-      {%- if entry.year and entry.type != 'unpublished' -%}({{ entry.year }}). {% endif %}{{ entry.title }}.
+      {%- if entry.year and entry.type != 'unpublished' and entry.pubstate != 'submitted' -%}({{ entry.year }}). {% endif %}{{ entry.title }}{% assign title_end = entry.title | slice: -1 %}{% unless title_end == '?' %}.{% endunless %}
     </div>
 
     <!-- Journal/Periodical (APA: Journal, volume(issue), pages.) -->
@@ -212,7 +212,8 @@
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
       {% endif %}
-      {% if entry.html %}
+      {% assign doi_url = entry.doi | prepend: 'https://doi.org/' %}
+      {% if entry.html and entry.html != doi_url %}
         {% if entry.html contains '://' %}
           <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
         {% else %}

@@ -14,6 +14,6 @@ My teaching follows one principle: **internalizing principles for principled ext
 
 **Principled externalizing.** Out-of-class team assignments present new, ambiguous challenges, different from the in-class cases but solvable through the principles just learned. Students must diagnose the situation, select the right framework, and defend their reasoning. The output demonstrates not just recall, but application.
 
-In 2024, I received the **Ossian R. MacKenzie Teaching Award**, given annually to one doctoral student across all departments in the Smeal College of Business for teaching performance. At Penn State, I taught Entrepreneurial Mindset. At Oklahoma State, I will teach organizational behavior.
+In 2024, I received the **Ossian R. MacKenzie Teaching Award**, given annually to one doctoral student across all departments in the Smeal College of Business for teaching performance. At Penn State, I taught Entrepreneurial Mindset. At Oklahoma State, I teach Managing Behavior and Organizations.
 
 {% include courses.liquid %}

@@ -27,6 +27,14 @@ My work has been featured in [**The Rockefeller Foundation**](https://www.rockef
 
 </div>
 
+### Invited Book Chapters
+
+<div class="publications">
+
+{% bibliography --query @incollection %}
+
+</div>
+
 ### Manuscripts Under Review & In Preparation
 
 *Authorship order for some works is tentative and subject to change.*

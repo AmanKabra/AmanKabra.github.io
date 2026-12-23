@@ -36,6 +36,7 @@ cv:
         position: Assistant Professor (tenure track)
         location: USA
         start_date: 2026
+        end_date: Present
         summary: Department of Management, Spears School of Business.
 
       - company: Pennsylvania State University
@@ -45,7 +46,7 @@ cv:
         end_date: 2026
         highlights:
           - "Doctoral student lead on $2.2M U.S. Army Research Institute grant"
-          - "Instructor of Record: Entrepreneurial Mindset (5/5)"
+          - "Instructor of Record: Entrepreneurial Mindset (median student evaluation: 5/5)"
 
       - company: Indian School of Business
         position: Research Associate
@@ -105,8 +106,9 @@ cv:
         summary: "$1,470 per year (2021--2026)"
 
     Teaching:
-      - bullet: "**Entrepreneurial Mindset (MGMT 215)**, Penn State, undergraduate, 3 credits, Fall 2024 (student rating: 5/5)."
-      - bullet: "**Entrepreneurial Mindset (MGMT 215)**, Penn State, undergraduate, 3 credits, Spring 2024 (student rating: 5/5)."
+      - bullet: "**Managing Behavior and Organizations (MGMT 3123)**, Oklahoma State, undergraduate, 3 credits, Fall 2026 (student evaluations: median 5/5, mean 4.74/5)."
+      - bullet: "**Entrepreneurial Mindset (MGMT 215)**, Penn State, undergraduate, 3 credits, Fall 2024 (student evaluations: median 5/5, mean 5/5)."
+      - bullet: "**Entrepreneurial Mindset (MGMT 215)**, Penn State, undergraduate, 3 credits, Spring 2024 (student evaluations: median 5/5, mean 4.50/5)."
 
     Skills:
       - name: Programming
@@ -115,7 +117,7 @@ cv:
 
       - name: Methods
         icon: fa-solid fa-chart-line
-        keywords: "Experimental design, mixed methods, multilevel modeling, computational modeling"
+        keywords: "Experimental design, mixed methods, longitudinal analysis, multilevel modeling, text analysis, network analysis, computational modeling"
 
       - name: Tools
         icon: fa-solid fa-database
@@ -161,8 +163,10 @@ cv:
       - bullet: "INGRoup (2021--present)"
 
     Professional Service:
-      - bullet: "Ad hoc Reviewer, Academy of Management Journal"
-      - bullet: "Ad hoc Reviewer, Journal of Applied Psychology"
+      - bullet: "Ad hoc Reviewer, Academy of Management Journal (2026)"
+      - bullet: "Co-reviewer, Journal of Applied Psychology (2026)"
+      - bullet: "Reviewer, Academy of Management Annual Meeting: Organizational Behavior Division (2026); Research Methods Division (2025)"
+      - bullet: "Reviewer, INGRoup Annual Conference (2024--2026)"
       - bullet: "Roundtable Host, \"Halfway There\" Professional Development Workshop, Organizational Behavior Division, Academy of Management Annual Meeting (2026)"
 
     References:
