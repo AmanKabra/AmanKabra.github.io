@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://amankabra.github.io/sitemap.xml
+Sitemap: https://amankabra.com/sitemap.xml
