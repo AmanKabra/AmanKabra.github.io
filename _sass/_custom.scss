@@ -1,11 +1,11 @@
 /*******************************************************************************
  * Site look: type, color and spacing. Loaded last, so it overrides the theme.
- * Newsreader (headings) + Hanken Grotesk (text); navy and brick accents.
+ * Source Serif 4 (headings) + Source Sans 3 (text); navy and brick accents.
  ******************************************************************************/
 
 :root {
-  --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
   --brick: #b5441f;
   --muted: #5b6474;
   --global-text-color: #1c2433;
@@ -18,7 +18,7 @@
 
 body {
   font-family: var(--sans);
-  font-size: 1rem;
+  font-size: 1.0625rem;
   font-weight: 400;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
