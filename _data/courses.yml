@@ -2,11 +2,11 @@
   school: Spears School of Business, Oklahoma State University
   description: A 3-credit undergraduate course on organizational behavior.
   evaluations:
-    - Fall 2026: median 5/5, mean 4.74/5
+    - Fall 2026: median 5/5, mode 5/5, mean 4.74/5
 
 - title: Entrepreneurial Mindset (MGMT 215)
   school: Smeal College of Business, Pennsylvania State University
   description: A 3-credit undergraduate course on entrepreneurial reasoning, customer discovery, and problem-based learning.
   evaluations:
-    - Fall 2024: median 5/5, mean 5/5
-    - Spring 2024: median 5/5, mean 4.50/5
+    - Fall 2024: median 5/5, mode 5/5, mean 5/5
+    - Spring 2024: median 5/5, mode 5/5, mean 4.50/5
