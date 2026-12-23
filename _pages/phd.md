@@ -2,7 +2,6 @@
 layout: page
 permalink: /phd/
 title: Ph.D.
-description:
 nav: true
 nav_order: 5
 ---

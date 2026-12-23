@@ -2,13 +2,13 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description:
 nav: true
 nav_order: 3
-calendar: false
 ---
 
-My teaching follows one principle: **internalizing principles for principled externalizing**.
+My teaching runs on a loop: **practice teaches the principle, and the principle sharpens the practice**.
+
+{% include teaching_loop.liquid %}
 
 **Internalizing principles.** Students first confront complex organizational problems without theoretical guidance. Through Socratic questioning, they discover the limits of intuition, then learn established frameworks designed to identify the core tension driving the problem. Returning to the original case with the framework in hand cements the principle.
 
