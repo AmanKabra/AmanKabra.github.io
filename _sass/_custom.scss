@@ -360,6 +360,175 @@ nav[data-toggle="toc"] .nav-link:hover {
   font-size: 0.95rem;
 }
 
+/* Home page graphics */
+.levels {
+  overflow: hidden;
+  margin-top: 1.25rem;
+}
+
+.levels svg {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  fill: var(--global-theme-color);
+}
+
+.levels .l {
+  stroke: #b9c4d6;
+  stroke-width: 1.5;
+}
+
+.levels .h {
+  fill: #fff;
+}
+
+.levels .r {
+  stroke: #b9c4d6;
+  stroke-width: 1.5;
+}
+
+.levels .d {
+  fill: var(--brick);
+}
+
+.levels text {
+  fill: var(--global-text-color);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  text-anchor: middle;
+}
+
+.glance {
+  clear: both;
+}
+
+.glance ul,
+.glance ol {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.methods {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem 0.75rem;
+}
+
+.methods li {
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.methods svg {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 0.4rem;
+  fill: none;
+  stroke: var(--global-theme-color);
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.methods .f {
+  fill: var(--global-theme-color);
+}
+
+.methods .b {
+  fill: var(--brick);
+  stroke: var(--brick);
+}
+
+.methods .bl {
+  stroke: var(--brick);
+  stroke-width: 3;
+}
+
+.methods .w {
+  fill: #fff;
+  stroke: none;
+}
+
+.path {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.path li {
+  position: relative;
+  padding: 1.4rem 0.9rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.path li::before {
+  position: absolute;
+  top: 5px;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: #b9c4d6;
+  content: "";
+}
+
+.path li::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--global-theme-color);
+  content: "";
+}
+
+.path li:last-child::before {
+  display: none;
+}
+
+.path li:last-child::after {
+  background: var(--brick);
+}
+
+.path li > * {
+  display: block;
+}
+
+.path .when,
+.path li > span:last-child {
+  color: var(--muted);
+}
+
+@media (max-width: 575.98px) {
+  .methods {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .path {
+    grid-template-columns: 1fr;
+  }
+
+  .path li {
+    padding: 0 0 0.9rem 1.6rem;
+  }
+
+  .path li::before {
+    top: 5px;
+    right: auto;
+    bottom: -5px;
+    left: 5px;
+    width: 2px;
+    height: auto;
+  }
+
+  .path li::after {
+    top: 5px;
+  }
+}
+
 /* Footer */
 footer.sticky-bottom {
   margin-top: 2rem !important;
