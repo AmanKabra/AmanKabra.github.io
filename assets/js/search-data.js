@@ -49,6 +49,11 @@ ninja.data = [{
           description: "A 3-credit undergraduate course on entrepreneurial reasoning, customer discovery, and problem-based learning.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/entrepreneurial-mindset/";
+            },},{id: "teachings-managing-behavior-and-organizations-mgmt-3123",
+          title: 'Managing Behavior and Organizations (MGMT 3123)',
+          description: "A 3-credit undergraduate course on organizational behavior.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/managing-behavior-organizations/";
             },},{
         id: 'social-cv',
         title: 'CV',
