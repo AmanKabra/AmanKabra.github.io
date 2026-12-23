@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an Assistant Professor of Organizational Behavior at the Spears School of Business, Oklahoma State University. I try to understand **how people make decisions**—as individuals, as teams, and as whole organizations.
+I am an Assistant Professor of Organizational Behavior at the Spears School of Business, Oklahoma State University. I study **how people make decisions**—as individuals, as teams, and as whole organizations.
 
 {% include about_levels.liquid %}
 
