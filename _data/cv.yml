@@ -1,10 +1,9 @@
 cv:
-  name: Aman Kabra
   label: Assistant Professor of Organizational Behavior
   email: amankabra4@gmail.com
   location: USA
   image: ""
-  summary: OB scientist studying judgment and decision making.
+  summary: Organizational behavior scholar studying judgment and decision making.
 
   social_networks:
     - network: Email
@@ -22,7 +21,6 @@ cv:
         end_date: 2026
         highlights:
           - "Dissertation: Beyond Workload: How Demand Configurations Shape Strain"
-          - "Committee: S. E. Humphrey (chair), M. M. Luciano, S. Park, J. M. LeBreton"
 
       - institution: BITS Pilani
         location: India
@@ -32,21 +30,11 @@ cv:
         end_date: 2017
 
     Experience:
-      - company: Oklahoma State University
+      - company: Spears School of Business, Oklahoma State University
         position: Assistant Professor (tenure track)
         location: USA
         start_date: 2026
         end_date: Present
-        summary: Department of Management, Spears School of Business.
-
-      - company: Pennsylvania State University
-        position: Graduate Research & Teaching Assistant
-        location: USA
-        start_date: 2021
-        end_date: 2026
-        highlights:
-          - "Doctoral student lead on $2.2M U.S. Army Research Institute grant"
-          - "Instructor of Record: Entrepreneurial Mindset (median student evaluation: 5/5)"
 
       - company: Indian School of Business
         position: Research Associate
@@ -66,13 +54,6 @@ cv:
         start_date: 2017
         end_date: 2018
 
-      - company: Credit Suisse, ISB, HUL, MAHLE
-        position: Intern
-        location: India
-        start_date: 2014
-        end_date: 2017
-        summary: Summer and winter internships during undergraduate program.
-
     Conference Presentations:
       - bullet: "Schouten, M. E., **Kabra, A.**, & Humphrey, S. E. (2026). Expertise evaluation: A dimensional framework. 21st Annual INGRoup Conference, Pittsburgh, PA."
       - bullet: "Schouten, M. E., **Kabra, A.**, & Humphrey, S. E. (2026). Expertise evaluation: A dimensional framework. 86th Annual Meeting of the Academy of Management, Philadelphia, PA."
@@ -83,109 +64,22 @@ cv:
       - bullet: "Schouten, M. E., Humphrey, S. E., & **Kabra, A.** (2022). Expertise recognition: A multilevel process model. 17th Annual INGRoup Conference, Hamburg, Germany."
       - bullet: "Gupta, A., **Kabra, A.**, & Pillutla, M. M. (2022). Desensitizing taboo tradeoffs. 82nd Annual Meeting of the Academy of Management, Seattle, WA."
 
-    Grants:
-      - bullet: "**Task Interdependence in Multiteam Systems.** U.S. Army Research Institute, $2.2M (2021--2024). Doctoral student lead at Penn State."
-      - bullet: "**Summer Research Grant.** U.S. Army Research Institute, $4,400/year (2023--2025)."
-      - bullet: "**Smeal Small Research Grant.** Pennsylvania State University, multiple awards (2023--2026)."
-      - bullet: "**Summer Research Grant.** Pennsylvania State University, $2,979 (2022)."
-
-    Awards:
-      - title: Ossian R. MacKenzie Teaching Award
-        date: 2024
-        awarder: Pennsylvania State University
-        summary: "One doctoral student across Smeal College of Business ($1,000)"
-
-      - title: Gerald I. Susman Endowment Award
-        date: 2023
-        awarder: Pennsylvania State University
-        summary: "$1,400"
-
-      - title: "Management & Organization Enhancement Scholarship"
-        date: 2021
-        awarder: Pennsylvania State University
-        summary: "$1,470 per year (2021--2026)"
+    Grants and Awards:
+      - bullet: "Task Interdependence in Multiteam Systems, U.S. Army Research Institute, $2.2 million (2021–2024). Role: doctoral student lead at Penn State."
+      - bullet: "Summer Research Grant, U.S. Army Research Institute (2023–2025)."
+      - bullet: "Ossian R. MacKenzie Teaching Award, Smeal College of Business, Penn State (2024)."
+      - bullet: "Gerald I. Susman Endowment Award, Penn State (2023)."
+      - bullet: "Smeal Small Research Grants, Penn State (2023–2026)."
+      - bullet: "Summer Research Grant, Penn State (2022)."
+      - bullet: "Management & Organization Enhancement Scholarship, Penn State (2021–2026)."
 
     Teaching:
-      - bullet: "**Managing Behavior and Organizations (MGMT 3123)**, Oklahoma State, undergraduate, 3 credits, Fall 2026 (student evaluations: median 5/5, mean 4.74/5)."
-      - bullet: "**Entrepreneurial Mindset (MGMT 215)**, Penn State, undergraduate, 3 credits, Fall 2024 (student evaluations: median 5/5, mean 5/5)."
-      - bullet: "**Entrepreneurial Mindset (MGMT 215)**, Penn State, undergraduate, 3 credits, Spring 2024 (student evaluations: median 5/5, mean 4.50/5)."
+      - bullet: "Managing Behavior and Organizations (MGMT 3123), Oklahoma State, Fall 2026."
+      - bullet: "Entrepreneurial Mindset (MGMT 215), Penn State, Spring and Fall 2024."
 
-    Skills:
-      - name: Programming
-        icon: fa-solid fa-code
-        keywords: "Python, R, L<sup>A</sup>T<sub>E</sub>X"
+    Service:
+      - bullet: "Reviewer: Academy of Management Journal (ad hoc), Journal of Applied Psychology (co-reviewer), Academy of Management Annual Meeting, INGRoup Annual Conference."
+      - bullet: "Roundtable host, Halfway There Professional Development Workshop, Academy of Management Annual Meeting (2026)."
 
-      - name: Methods
-        icon: fa-solid fa-chart-line
-        keywords: "Experimental design, mixed methods, longitudinal analysis, multilevel modeling, text analysis, network analysis, computational modeling"
-
-      - name: Tools
-        icon: fa-solid fa-database
-        keywords: "Qualtrics, REDCap, Gorilla, MTurk, Prolific, Tableau, NVivo, LIWC"
-
-    Interests:
-      - name: Judgment & Decision Making
-        icon: fa-solid fa-brain
-        keywords: "Expertise evaluation, confidence calibration, taboo tradeoffs"
-
-      - name: Group Dynamics
-        icon: fa-solid fa-people-group
-        keywords: "Multiteam systems, team design, organizational structure"
-
-    Certificates:
-      - name: NLP in Python
-        date: 2020
-        issuer: DeepLearning.AI
-        icon: fa-solid fa-robot
-
-      - name: Data Science Professional
-        date: 2020
-        issuer: IBM
-        icon: fa-solid fa-database
-
-      - name: Lean Six Sigma Black Belt
-        date: 2019
-        issuer: QAI Global
-        icon: fa-solid fa-award
-
-      - name: Technology Entrepreneurship
-        date: 2016
-        issuer: Indian School of Business
-        icon: fa-solid fa-lightbulb
-
-      - name: Lean Six Sigma Green Belt
-        date: 2015
-        issuer: KPMG
-        icon: fa-solid fa-certificate
-
-    Professional Affiliations:
-      - bullet: "Academy of Management (2021--present)"
-      - bullet: "INGRoup (2021--present)"
-
-    Professional Service:
-      - bullet: "Ad hoc Reviewer, Academy of Management Journal (2026)"
-      - bullet: "Co-reviewer, Journal of Applied Psychology (2026)"
-      - bullet: "Reviewer, Academy of Management Annual Meeting: Organizational Behavior Division (2026); Research Methods Division (2025)"
-      - bullet: "Reviewer, INGRoup Annual Conference (2024--2026)"
-      - bullet: "Roundtable Host, \"Halfway There\" Professional Development Workshop, Organizational Behavior Division, Academy of Management Annual Meeting (2026)"
-
-    References:
-      - name: Stephen E. Humphrey
-        icon: fa-solid fa-user
-        reference: "[Pennsylvania State University](https://directory.smeal.psu.edu/seh25)"
-
-      - name: Margaret M. Luciano
-        icon: fa-solid fa-user
-        reference: "[Pennsylvania State University](https://directory.smeal.psu.edu/mzl6016)"
-
-      - name: James M. LeBreton
-        icon: fa-solid fa-user
-        reference: "[Pennsylvania State University](https://psych.la.psu.edu/directory/jml70)"
-
-      - name: John Hollenbeck
-        icon: fa-solid fa-user
-        reference: "[Michigan State University](https://broad.msu.edu/profile/jrh/)"
-
-      - name: Russell R. Barton
-        icon: fa-solid fa-user
-        reference: "[Pennsylvania State University](https://directory.smeal.psu.edu/rrb2)"
+    Methods:
+      - bullet: "Experimental design, mixed methods, longitudinal analysis, multilevel modeling, text analysis, network analysis, and computational modeling, using Python and R."

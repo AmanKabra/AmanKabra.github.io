@@ -6,7 +6,7 @@ nav: true
 nav_order: 4
 cv_pdf: /assets/pdf/Kabra_CV.pdf
 cv_format: rendercv
-description: Curriculum vitae of Aman Kabra.
+description:
 toc:
   sidebar: left
 ---
