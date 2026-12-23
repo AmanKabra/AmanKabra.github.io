@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Curriculum vitae of Aman Kabra.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
