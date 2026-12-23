@@ -7,9 +7,11 @@ nav: true
 nav_order: 2
 ---
 
-Every choice an organization makes — who to hire, which project to fund, what actions to take — traces back to a judgment call. Strip away the context, and what remains is a person (or a group of people) weighing judgment and making a decision. That is what I study.
+Much of the work we depend on is too large and too specialized for any single team. An emergency response joins fire, medical, and law-enforcement teams; a patient passes from an ambulance crew to an emergency department to a surgical team. Yet **capable teams do not automatically make a capable system**.
 
-My research asks how people judge, decide, and coordinate — and how these processes change when the decision maker is not one person but a team, a multiteam system, or an entire organization. I draw on the judgment and decision making (JDM) space to understand when human judgment works, when it breaks down, and what conditions tip the balance.
+I study how these systems of teams reach decisions, through three connected processes.
+
+{% include research_processes.liquid %}
 
 ---
 

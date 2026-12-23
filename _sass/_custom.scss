@@ -391,6 +391,15 @@ nav[data-toggle="toc"] .nav-link:hover {
   fill: var(--brick);
 }
 
+.levels .on {
+  stroke: var(--global-theme-color);
+  stroke-width: 1.5;
+}
+
+.levels .m {
+  fill: #b9c4d6;
+}
+
 .levels text {
   fill: var(--global-text-color);
   font-family: var(--sans);
@@ -503,6 +512,10 @@ nav[data-toggle="toc"] .nav-link:hover {
 }
 
 @media (max-width: 575.98px) {
+  .levels text {
+    font-size: 17px;
+  }
+
   .methods {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -526,6 +539,65 @@ nav[data-toggle="toc"] .nav-link:hover {
 
   .path li::after {
     top: 5px;
+  }
+}
+
+/* Research page graphic */
+.processes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem 2rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.processes li {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.processes li > strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.processes li > span {
+  color: var(--muted);
+}
+
+.processes svg {
+  max-width: 170px;
+  margin-bottom: 0.6rem;
+}
+
+.processes .k,
+.processes .a {
+  stroke: var(--brick);
+  stroke-width: 2;
+}
+
+.processes .a {
+  fill: none;
+}
+
+@media (max-width: 575.98px) {
+  .processes {
+    grid-template-columns: 1fr;
+  }
+
+  .processes li {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 1rem;
+  }
+
+  .processes svg {
+    grid-row: 1 / 4;
+    margin: 0;
   }
 }
 
